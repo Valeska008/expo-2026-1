@@ -1,0 +1,154 @@
+{
+  "etudes_etranger": {
+    "canada": {
+      "visa_etudiant": {
+        "type": "Visa d'études (Study Permit)",
+        "duree": "Durée des études + 90 jours",
+        "documents": [
+          "Lettre d'acceptation universitaire",
+          "Preuve de fonds (environ 10,000-12,000 CAD/an)",
+          "Passeport valide",
+          "Certificat médical",
+          "Assurance maladie"
+        ],
+        "cout_visa": "150 CAD",
+        "delai_traitement": "2-8 semaines"
+      },
+      "bourses": [
+        {
+          "nom": "Bourse d'Excellence du Québec",
+          "montant": "jusqu'à 25,000 CAD/an",
+          "criteres": "Excellence académique, citoyen canadien ou résident permanent",
+          "organisme": "Ministère de l'Éducation du Québec"
+        },
+        {
+          "nom": "Bourse Vanier Canada",
+          "montant": "50,000 CAD/an pendant 3 ans",
+          "criteres": "Doctorat, excellence académique, recherche, leadership",
+          "organisme": "Gouvernement du Canada"
+        }
+      ],
+      "cout_vie": {
+        "montreal": "8,000-12,000 CAD/an",
+        "toronto": "10,000-15,000 CAD/an",
+        "quebec": "7,000-10,000 CAD/an"
+      },
+      "universites_populaires": [
+        "Université de Montréal",
+        "Université McGill",
+        "Université Laval",
+        "Université du Québec à Montréal"
+      ]
+    },
+    "france": {
+      "visa_etudiant": {
+        "type": "Visa étudiant long séjour",
+        "duree": "90 jours (renouvelable)",
+        "documents": [
+          "Lettre d'acceptation",
+          "Preuve de ressources financières (2,000€/mois)",
+          "Logement assuré",
+          "Assurance santé",
+          "Visa de santé (OFII)"
+        ],
+        "cout_visa": "60€",
+        "delai_traitement": "2-3 mois"
+      },
+      "bourses": [
+        {
+          "nom": "Bourse Campus France",
+          "montant": "100-400€/mois",
+          "criteres": "Selon pays d'origine et niveau d'études",
+          "organisme": "Campus France"
+        },
+        {
+          "nom": "Bourse Eiffel",
+          "montant": "1,181-1,383€/mois",
+          "criteres": "Master et Doctorat, excellence académique",
+          "organisme": "Ministère français des Affaires étrangères"
+        }
+      ],
+      "cout_vie": {
+        "paris": "1,000-1,500€/mois",
+        "province": "700-1,000€/mois"
+      },
+      "universites_populaires": [
+        "Université Paris-Saclay",
+        "Université de Strasbourg",
+        "Université de Bordeaux",
+        "Sciences Po Paris"
+      ]
+    },
+    "usa": {
+      "visa_etudiant": {
+        "type": "Visa F-1 (étudiant) ou J-1 (échange)",
+        "duree": "Durée des études + 60 jours",
+        "documents": [
+          "Formulaire I-20 (de l'université)",
+          "Preuve de ressources (environ 25,000-30,000 USD/an)",
+          "Passeport valide",
+          "SEVIS Fee (350 USD)",
+          "Entretien à l'ambassade"
+        ],
+        "cout_visa": "160 USD",
+        "delai_traitement": "1-3 mois"
+      },
+      "bourses": [
+        {
+          "nom": "Bourse Fulbright",
+          "montant": "varie selon le programme",
+          "criteres": "Échange académique, excellence",
+          "organisme": "Département d'État américain"
+        },
+        {
+          "nom": "Bourse Rotary",
+          "montant": "jusqu'à 30,000 USD",
+          "criteres": "Leadership, service communautaire",
+          "organisme": "Rotary International"
+        }
+      ],
+      "cout_vie": {
+        "new_york": "15,000-25,000 USD/an",
+        "californie": "12,000-20,000 USD/an",
+        "midwest": "10,000-15,000 USD/an"
+      },
+      "universites_populaires": [
+        "Harvard University",
+        "MIT",
+        "Stanford University",
+        "University of California Berkeley"
+      ]
+    },
+    "republique_dominicaine": {
+      "visa_etudiant": {
+        "type": "Visa étudiant",
+        "duree": "1 an (renouvelable)",
+        "documents": [
+          "Lettre d'acceptation universitaire",
+          "Certificat de police",
+          "Certificat médical",
+          "Preuve de ressources financières"
+        ],
+        "cout_visa": "50-100 USD",
+        "delai_traitement": "1-2 semaines"
+      },
+      "bourses": [
+        {
+          "nom": "Bourse gouvernementale dominicaine",
+          "montant": "partielle ou complète",
+          "criteres": "Excellence académique, citoyen haïtien",
+          "organisme": "Gouvernement dominicain"
+        }
+      ],
+      "cout_vie": {
+        "santo_domingo": "3,000-5,000 USD/an",
+        "santiago": "2,500-4,000 USD/an"
+      },
+      "universites_populaires": [
+        "Universidad Autónoma de Santo Domingo",
+        "Pontificia Universidad Católica Madre y Maestra",
+        "Instituto Tecnológico de Santo Domingo"
+      ]
+    }
+  }
+}

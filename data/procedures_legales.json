@@ -1,0 +1,80 @@
+{
+  "procedures_legales": {
+    "passeport": {
+      "demande": {
+        "lieu": "Direction de l'Immigration et de l'Émigration (DIE)",
+        "documents": [
+          "Certificat de naissance original",
+          "Carte d'identification nationale (CIN)",
+          "2 photos d'identité",
+          "Justificatif de domicile",
+          "Timbre fiscal (500 HTG)",
+          "Formulaire de demande"
+        ],
+        "delai": "2-4 semaines",
+        "cout": "3,000 HTG (ordinaire), 5,000 HTG (express)",
+        "validite": "5 ans pour adulte, 3 ans pour enfant"
+      },
+      "renouvellement": {
+        "documents": [
+          "Ancien passeport",
+          "Carte d'identification nationale",
+          "2 photos d'identité",
+          "Justificatif de domicile",
+          "Timbre fiscal"
+        ],
+        "delai": "1-2 semaines",
+        "cout": "2,500 HTG"
+      }
+    },
+    "legalisation_documents": {
+      "menfp": {
+        "nom": "Ministère de l'Éducation Nationale et de la Formation Professionnelle",
+        "documents": ["diplômes", "relevés de notes", "certificats scolaires"],
+        "procedure": "Authentification par le MENFP puis MAE",
+        "delai": "1-2 semaines",
+        "cout": "500 HTG par document"
+      },
+      "mae": {
+        "nom": "Ministère des Affaires Étrangères",
+        "documents": ["diplômes légalisés", "certificats"],
+        "procedure": "Légalisation finale pour usage international",
+        "delai": "3-5 jours ouvrables",
+        "cout": "200 HTG par document"
+      },
+      "ambassades": {
+        "procedure": "Légalisation consulaire selon le pays de destination",
+        "pays_visa_obligatoire": ["USA", "Canada", "France", "Royaume-Uni"],
+        "pays_sans_visa": ["République Dominicaine", "Sénégal", "Mali"],
+        "conseil": "Vérifier les exigences spécifiques du pays"
+      }
+    },
+    "examens_internationaux": {
+      "toeic": {
+        "description": "Test d'anglais pour études",
+        "cout": "4,000-6,000 HTG",
+        "centres": ["Alliance Française", "Instituts privés"],
+        "validite": "2 ans"
+      },
+      "toefl": {
+        "description": "Test of English as a Foreign Language",
+        "cout": "200 USD",
+        "centres": ["ETS autorisés"],
+        "validite": "2 ans"
+      },
+      "ielts": {
+        "description": "International English Language Testing System",
+        "cout": "180-250 USD",
+        "centres": ["British Council"],
+        "validite": "2 ans"
+      }
+    },
+    "conseils_pratiques": {
+      "verification_documents": "Toujours vérifier la validité des documents avant de partir",
+      "photocopies": "Faire des photocopies certifiées de tous les documents importants",
+      "sauvegarde": "Scanner et sauvegarder numériquement tous les documents",
+      "urgence": "Avoir un plan B en cas de perte de documents",
+      "conseil_legal": "Consulter un avocat spécialisé en droit des étrangers si nécessaire"
+    }
+  }
+}

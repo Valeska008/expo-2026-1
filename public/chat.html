@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat | GidPam - Conseiller d'Orientation</title>
+    <meta name="description" content="Discute avec GidPam, ton guide d'orientation personnel.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="chat-page">
+    <!-- Chat Header -->
+    <header class="chat-header">
+        <div class="chat-header-content">
+            <a href="index.html" class="back-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+            </a>
+            
+            <div class="chat-header-info">
+                <div class="chat-avatar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                <div class="chat-header-text">
+                    <h1>GidPam</h1>
+                    <span class="status" data-i18n="chat_status">En ligne - Prêt à t'aider</span>
+                </div>
+            </div>
+            
+            <div class="chat-header-actions">
+                <div class="language-selector compact">
+                    <button class="lang-btn-compact" id="chatLangBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <span id="chatCurrentLang">FR</span>
+                    </button>
+                    <div class="lang-dropdown" id="chatLangDropdown">
+                        <button class="lang-option active" data-lang="fr">Français</button>
+                        <button class="lang-option" data-lang="en">English</button>
+                        <button class="lang-option" data-lang="ht">Kreyòl Ayisyen</button>
+                    </div>
+                </div>
+                
+                <button class="icon-btn" onclick="showHistory()" title="Historique des conversations">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </button>
+                
+                <button class="icon-btn" onclick="clearChat()" title="Nouvelle conversation">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 5v14M5 12h14"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Chat Container -->
+    <main class="chat-container">
+        <!-- Language Selection Screen -->
+        <div class="language-picker-screen" id="languagePickerScreen">
+            <div class="language-picker-content">
+                <div class="language-picker-avatar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                <h1>GidPam</h1>
+                <p>Choisissez votre langue / Select your language / Chwazi lang ou a</p>
+                
+                <div class="language-picker-buttons">
+                    <button class="language-picker-btn" onclick="startChatWithLanguage('fr')">
+                        <span class="language-flag">🇭🇹</span>
+                        <div class="language-info">
+                            <strong>Français</strong>
+                            <small>French</small>
+                        </div>
+                    </button>
+                    <button class="language-picker-btn" onclick="startChatWithLanguage('en')">
+                        <span class="language-flag">🇺🇸</span>
+                        <div class="language-info">
+                            <strong>English</strong>
+                            <small>English</small>
+                        </div>
+                    </button>
+                    <button class="language-picker-btn" onclick="startChatWithLanguage('ht')">
+                        <span class="language-flag">🇭🇹</span>
+                        <div class="language-info">
+                            <strong>Kreyòl Ayisyen</strong>
+                            <small>Haitian Creole</small>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Welcome Screen -->
+        <div class="chat-welcome" id="welcomeScreen" style="display: none;">
+            <div class="welcome-content">
+                <div class="welcome-avatar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                <h2 data-i18n="welcome_title">Bonjou! Koman ou ye?</h2>
+                <p data-i18n="welcome_subtitle">Je suis GidPam, ton guide d'orientation. Comment puis-je t'aider aujourd'hui?</p>
+                
+                <div class="suggestion-cards">
+                    <button class="suggestion-card" onclick="sendSuggestion('Quelles sont les filières d\'études disponibles en Haïti?')">
+                        <div class="suggestion-icon blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                            </svg>
+                        </div>
+                        <div class="suggestion-text">
+                            <strong data-i18n="suggestion_1_title">Explorer les filières</strong>
+                            <span data-i18n="suggestion_1_desc">Découvre les options d'études</span>
+                        </div>
+                    </button>
+                    
+                    <button class="suggestion-card" onclick="sendSuggestion('Comment puis-je obtenir une bourse pour étudier à l\'étranger?')">
+                        <div class="suggestion-icon green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                            </svg>
+                        </div>
+                        <div class="suggestion-text">
+                            <strong data-i18n="suggestion_2_title">Bourses et étranger</strong>
+                            <span data-i18n="suggestion_2_desc">Études internationales</span>
+                        </div>
+                    </button>
+                    
+                    <button class="suggestion-card" onclick="sendSuggestion('Je me sens stressé par mes études et mon avenir, que faire?')">
+                        <div class="suggestion-icon pink">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                        <div class="suggestion-text">
+                            <strong data-i18n="suggestion_3_title">Soutien émotionnel</strong>
+                            <span data-i18n="suggestion_3_desc">Parle de tes inquiétudes</span>
+                        </div>
+                    </button>
+                    
+                    <button class="suggestion-card" onclick="sendSuggestion('Quels métiers ont de l\'avenir en Haïti?')">
+                        <div class="suggestion-icon yellow">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 20h9"/>
+                                <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
+                            </svg>
+                        </div>
+                        <div class="suggestion-text">
+                            <strong data-i18n="suggestion_4_title">Métiers d'avenir</strong>
+                            <span data-i18n="suggestion_4_desc">Carrières prometteuses</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Messages Container -->
+        <div class="messages-wrapper" id="messagesWrapper">
+            <div class="messages-container" id="messagesContainer"></div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+            </div>
+            <div class="typing-bubble">
+                <div class="typing-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Error Message -->
+        <div class="error-banner" id="errorBanner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <path d="M12 8v4M12 16h.01"/>
+            </svg>
+            <span data-i18n="error_message">Désolé, une erreur s'est produite. Réessaye dans un moment.</span>
+            <button onclick="hideError()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+    </main>
+
+    <!-- Input Area -->
+    <div class="chat-input-area">
+        <form id="chatForm" class="chat-form">
+            <div class="input-container">
+                <textarea 
+                    id="messageInput" 
+                    placeholder="Écris ton message ici..."
+                    rows="1"
+                    data-i18n-placeholder="input_placeholder"
+                ></textarea>
+                <div class="input-actions">
+                    <button type="button" id="voiceButton" onclick="toggleVoiceRecognition()" class="voice-btn" title="Parler">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                            <path d="M19 10v1a7 7 0 0 1-14 0v-1"/>
+                            <line x1="12" y1="19" x2="12" y2="23"/>
+                            <line x1="8" y1="23" x2="16" y2="23"/>
+                        </svg>
+                    </button>
+                    <button type="button" onclick="showFileOptions()" class="file-btn" title="Télécharger">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14,2 14,8 20,8"/>
+                            <line x1="16" y1="13" x2="8" y2="13"/>
+                            <line x1="16" y1="17" x2="8" y2="17"/>
+                            <polyline points="10,9 9,9 8,9"/>
+                        </svg>
+                    </button>
+                    <button type="submit" id="sendButton" disabled>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </form>
+        <p class="input-disclaimer" data-i18n="input_disclaimer">
+            GidPam est ton guide, mais n'hésite pas à parler aussi aux adultes de confiance autour de toi.
+        </p>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

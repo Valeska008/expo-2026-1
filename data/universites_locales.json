@@ -1,0 +1,59 @@
+{
+  "universites_locales": {
+    "ueh": {
+      "nom": "Université d'État d'Haïti (UEH)",
+      "facultes": [
+        {
+          "nom": "Faculté de Droit et des Sciences Économiques",
+          "programmes": ["Droit", "Économie", "Gestion", "Comptabilité"],
+          "frais_annuels": "15,000 - 25,000 HTG"
+        },
+        {
+          "nom": "Faculté des Sciences Humaines",
+          "programmes": ["Lettres", "Histoire", "Philosophie", "Psychologie"],
+          "frais_annuels": "12,000 - 20,000 HTG"
+        },
+        {
+          "nom": "Faculté des Sciences",
+          "programmes": ["Mathématiques", "Physique", "Chimie", "Biologie"],
+          "frais_annuels": "18,000 - 30,000 HTG"
+        },
+        {
+          "nom": "Faculté de Médecine et de Pharmacie",
+          "programmes": ["Médecine", "Pharmacie", "Odontologie"],
+          "frais_annuels": "35,000 - 50,000 HTG"
+        },
+        {
+          "nom": "Faculté d'Agronomie et de Médecine Vétérinaire",
+          "programmes": ["Agronomie", "Médecine Vétérinaire"],
+          "frais_annuels": "20,000 - 35,000 HTG"
+        }
+      ],
+      "admission": {
+        "baccalaureat": "requis",
+        "concours": "obligatoire",
+        "documents": ["diplôme de bac", "relevé de notes", "certificat de naissance"]
+      }
+    },
+    "universites_privees": [
+      {
+        "nom": "Université Quisqueya",
+        "facultes": ["Droit", "Médecine", "Informatique", "Business"],
+        "frais_annuels": "150,000 - 300,000 HTG",
+        "accreditation": "reconnu par le MENFP"
+      },
+      {
+        "nom": "Université Épiscopale d'Haïti",
+        "facultes": ["Théologie", "Éducation", "Développement"],
+        "frais_annuels": "80,000 - 150,000 HTG",
+        "accreditation": "reconnu par le MENFP"
+      },
+      {
+        "nom": "Université Caraïbe",
+        "facultes": ["Médecine", "Droit", "Informatique"],
+        "frais_annuels": "200,000 - 400,000 HTG",
+        "accreditation": "reconnu par le MENFP"
+      }
+    ]
+  }
+}

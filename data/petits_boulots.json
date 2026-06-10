@@ -1,0 +1,132 @@
+{
+  "petits_boulots": {
+    "freelance_en_ligne": [
+      {
+        "categorie": "Rédaction et traduction",
+        "metiers": [
+          {
+            "nom": "Rédacteur web",
+            "plateformes": ["Upwork", "Fiverr", "Freelancer"],
+            "competences": "Français, anglais, créativité",
+            "revenus_moyens": "10-50 USD/heure",
+            "debutant_friendly": true
+          },
+          {
+            "nom": "Traducteur",
+            "plateformes": ["Gengo", "TranslatorsCafé", "ProZ"],
+            "competences": "Français ↔ Anglais/Créole",
+            "revenus_moyens": "0.05-0.15 USD/mot",
+            "debutant_friendly": true
+          }
+        ]
+      },
+      {
+        "categorie": "Informatique et design",
+        "metiers": [
+          {
+            "nom": "Saisie de données",
+            "plateformes": ["Clickworker", "Amazon Mechanical Turk", "Appen"],
+            "competences": "Précision, rapidité de frappe",
+            "revenus_moyens": "5-15 USD/heure",
+            "debutant_friendly": true
+          },
+          {
+            "nom": "Testeur de sites web",
+            "plateformes": ["UserTesting", "TryMyUI", "Userlytics"],
+            "competences": "Navigation internet, feedback",
+            "revenus_moyens": "10 USD/test (10-20 min)",
+            "debutant_friendly": true
+          },
+          {
+            "nom": "Community Manager",
+            "plateformes": ["Upwork", "PeoplePerHour"],
+            "competences": "Réseaux sociaux, communication",
+            "revenus_moyens": "15-40 USD/heure",
+            "debutant_friendly": false
+          }
+        ]
+      },
+      {
+        "categorie": "Éducation et tutorat",
+        "metiers": [
+          {
+            "nom": "Tuteur scolaire",
+            "plateformes": ["VIPKid", "QKids", "Superprof"],
+            "competences": "Matières scolaires, pédagogie",
+            "revenus_moyens": "10-25 USD/heure",
+            "debutant_friendly": false
+          },
+          {
+            "nom": "Correcteur de copies",
+            "plateformes": ["Upwork", "Freelancer"],
+            "competences": "Français, grammaire, orthographe",
+            "revenus_moyens": "5-15 USD/page",
+            "debutant_friendly": true
+          }
+        ]
+      }
+    ],
+    "travaux_locaux": [
+      {
+        "categorie": "Services à domicile",
+        "metiers": [
+          {
+            "nom": "Cours particuliers",
+            "ou_trouver": "Annonces locales, bouche à oreille",
+            "revenus_moyens": "500-2,000 HTG/heure",
+            "avantages": "Flexible, peut se combiner avec études"
+          },
+          {
+            "nom": "Baby-sitting",
+            "ou_trouver": "Réseaux sociaux, associations",
+            "revenus_moyens": "300-800 HTG/heure",
+            "avantages": "Horaires flexibles"
+          }
+        ]
+      },
+      {
+        "categorie": "Commerce et distribution",
+        "metiers": [
+          {
+            "nom": "Livreur à vélo",
+            "ou_trouver": "Applications de livraison",
+            "revenus_moyens": "200-500 HTG/course",
+            "avantages": "Revenus quotidiens possibles"
+          },
+          {
+            "nom": "Promoteur de produits",
+            "ou_trouver": "Entreprises locales",
+            "revenus_moyens": "300-1,000 HTG/jour",
+            "avantages": "Travail temporaire"
+          }
+        ]
+      }
+    ],
+    "conseils_pratiques": {
+      "debuter": [
+        "Commencer par des tâches simples pour gagner en expérience",
+        "Créer un profil professionnel sur les plateformes",
+        "Commencer avec des tarifs compétitifs",
+        "Demander des recommandations après chaque mission"
+      ],
+      "se_proteger": [
+        "Vérifier la réputation des plateformes",
+        "Utiliser des méthodes de paiement sécurisées",
+        "Déclarer ses revenus aux impôts",
+        "Éviter les arnaques (paiement d'avance)"
+      ],
+      "equilibre": [
+        "Ne pas négliger ses études pour le travail",
+        "Commencer petit pour tester",
+        "Utiliser les revenus pour financer ses études",
+        "Prévoir du temps pour se reposer"
+      ]
+    },
+    "plateformes_recommandees": {
+      "freelance": ["Upwork", "Fiverr", "Freelancer", "PeoplePerHour"],
+      "micro_taches": ["Amazon Mechanical Turk", "Clickworker", "Appen"],
+      "test_utilisateur": ["UserTesting", "TryMyUI", "Userlytics"],
+      "tutorat": ["VIPKid", "Superprof", "Preply"]
+    }
+  }
+}

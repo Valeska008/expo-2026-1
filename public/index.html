@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GidPam | Guide d'orientation pour les jeunes haïtiens</title>
+    <meta name="description" content="Un chatbot éducatif pour aider les jeunes haïtiens à trouver les meilleures filières, bourses et démarches pour leur avenir.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="landing-page">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                    <span>GidPam</span>
+            
+            <div class="nav-actions">
+                <div class="language-selector">
+                    <button class="lang-btn" id="langBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <span id="currentLang">FR</span>
+                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 9l6 6 6-6"/>
+                        </svg>
+                    </button>
+                    <div class="lang-dropdown" id="langDropdown">
+                        <button class="lang-option active" data-lang="fr">
+                            <span>Français</span>
+                        </button>
+                        <button class="lang-option" data-lang="en">
+                            <span>English</span>
+                        </button>
+                        <button class="lang-option" data-lang="ht">
+                            <span>Kreyòl Ayisyen</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <button class="btn btn-ghost" onclick="openAuthModal('login')" data-i18n="nav_login">
+                    Connexion
+                </button>
+                <button class="btn btn-primary" onclick="openAuthModal('register')" data-i18n="nav_register">
+                    S'inscrire
+                </button>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18"/>
+                </svg>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <div class="mobile-lang-selector">
+                <button class="mobile-lang-btn active" data-lang="fr">FR</button>
+                <button class="mobile-lang-btn" data-lang="en">EN</button>
+                <button class="mobile-lang-btn" data-lang="ht">HT</button>
+            </div>
+            <hr>
+            <a href="#features" data-i18n="nav_features">Fonctionnalités</a>
+            <a href="#about" data-i18n="nav_about">À propos</a>
+            <a href="#contact" data-i18n="nav_contact">Contact</a>
+            <hr>
+            <button class="btn btn-ghost w-full" onclick="openAuthModal('login')" data-i18n="nav_login">Connexion</button>
+            <button class="btn btn-primary w-full" onclick="openAuthModal('register')" data-i18n="nav_register">S'inscrire</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                    </svg>
+                    <span data-i18n="hero_badge">Conseiller d'orientation pour les jeunes haïtiens</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span data-i18n="hero_title_1">Construis</span>
+                    <span class="gradient-text" data-i18n="hero_title_2">ton avenir</span>
+                    <span data-i18n="hero_title_3">avec confiance</span>
+                </h1>
+                
+                <p class="hero-description" data-i18n="hero_description">
+                    GidPam est ton guide d'orientation personnel. Pose tes questions sur les études, 
+                    les carrières, les bourses et reçois des conseils personnalisés pour réussir ton parcours.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="chat.html" class="btn btn-primary btn-lg">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        <span data-i18n="hero_cta">Commencer une conversation</span>
+                    </a>
+                    <a href="#features" class="btn btn-outline btn-lg">
+                        <span data-i18n="hero_learn_more">En savoir plus</span>
+                    </a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label" data-i18n="stat_students">Étudiants aidés</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label" data-i18n="stat_careers">Filières couvertes</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label" data-i18n="stat_available">Disponible</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="chat-preview">
+                    <div class="chat-preview-header">
+                        <div class="preview-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                            </svg>
+                        </div>
+                        <div class="preview-info">
+                            <span class="preview-name">GidPam</span>
+                            <span class="preview-status" data-i18n="preview_status">En ligne</span>
+                        </div>
+                    </div>
+                    <div class="chat-preview-messages">
+                        <div class="preview-message assistant">
+                            <p data-i18n="preview_msg_1">Bonjou! Mwen la pou ede w. Ki kesyon ou genyen sou avni w?</p>
+                        </div>
+                        <div class="preview-message user">
+                            <p data-i18n="preview_msg_2">Je veux devenir médecin mais je ne sais pas par où commencer...</p>
+                        </div>
+                        <div class="preview-message assistant typing">
+                            <div class="typing-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="features_badge">Fonctionnalités</span>
+                <h2 class="section-title" data-i18n="features_title">Tout ce dont tu as besoin pour réussir</h2>
+                <p class="section-description" data-i18n="features_description">
+                    Des outils puissants pour t'accompagner dans ton parcours d'orientation
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon blue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="feature_1_title">Orientation Scolaire</h3>
+                    <p data-i18n="feature_1_desc">Découvre les filières adaptées à tes intérêts et capacités. Sciences, lettres, technique - explore toutes les options.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="feature_2_title">Études à l'Étranger</h3>
+                    <p data-i18n="feature_2_desc">Informations sur les bourses, les universités internationales et les démarches pour étudier à l'étranger.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon pink">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="feature_3_title">Soutien Émotionnel</h3>
+                    <p data-i18n="feature_3_desc">Un espace bienveillant pour parler de tes inquiétudes, du stress des examens et de la pression sociale.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon yellow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <path d="M8 21h8M12 17v4"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="feature_4_title">Carrières Tech</h3>
+                    <p data-i18n="feature_4_desc">Explore les métiers du numérique : programmation, design, marketing digital et plus encore.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon purple">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="feature_5_title">Conseils Pratiques</h3>
+                    <p data-i18n="feature_5_desc">Des astuces concrètes pour réussir tes examens, préparer ton CV et décrocher des opportunités.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon orange">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="feature_6_title">Adapté à Haïti</h3>
+                    <p data-i18n="feature_6_desc">Des conseils qui tiennent compte du contexte haïtien, des réalités locales et des opportunités disponibles.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-badge" data-i18n="about_badge">Notre Mission</span>
+                    <h2 class="section-title" data-i18n="about_title">Accompagner chaque jeune vers son potentiel</h2>
+                    <p data-i18n="about_p1">
+                        GidPam est né d'une volonté simple : aider les jeunes haïtiens à naviguer dans leurs choix 
+                        d'orientation avec confiance et clarté. Nous comprenons les défis uniques que tu peux 
+                        rencontrer.
+                    </p>
+                    <p data-i18n="about_p2">
+                        Que tu viennes d'un milieu modeste ou que tu fasses face à des incertitudes sur ton avenir, 
+                        GidPam est là pour t'écouter, te guider et t'encourager. Ton rêve est valide, et nous 
+                        sommes là pour t'aider à le réaliser.
+                    </p>
+                    <div class="about-checks">
+                        <div class="check-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span data-i18n="about_check_1">Gratuit et accessible</span>
+                        </div>
+                        <div class="check-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span data-i18n="about_check_2">Confidentiel et bienveillant</span>
+                        </div>
+                        <div class="check-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                            <span data-i18n="about_check_3">Disponible en créole, français et anglais</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="quote-card">
+                        <div class="quote-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                            </svg>
+                        </div>
+                        <blockquote data-i18n="about_quote">
+                            Chak jèn gen yon potansyèl. Nou la pou ede w dekouvri pa w la.
+                        </blockquote>
+                        <cite data-i18n="about_cite">- L'équipe GidPam</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg">
+            <div class="cta-orb orb-1"></div>
+            <div class="cta-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="cta_title">Prêt à découvrir ton chemin?</h2>
+                <p data-i18n="cta_description">Commence une conversation gratuite avec GidPam et explore tes possibilités.</p>
+                <a href="chat.html" class="btn btn-white btn-lg">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    <span data-i18n="cta_button">Parler avec GidPam</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                            </svg>
+                        </div>
+                        <span>GidPam</span>
+                    </div>
+                    <p data-i18n="footer_tagline">Ton conseiller d'orientation personnel pour construire un avenir brillant.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer_navigation">Navigation</h4>
+                    <a href="index.html" data-i18n="nav_home">Accueil</a>
+                    <a href="#features" data-i18n="nav_features">Fonctionnalités</a>
+                    <a href="#about" data-i18n="nav_about">À propos</a>
+                    <a href="chat.html" data-i18n="footer_chat">Chat</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer_contact">Contact</h4>
+                    <a href="mailto:contact@avniou.ht">contact@avniou.ht</a>
+                    <p>Port-au-Prince, Haïti</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer_languages">Langues</h4>
+                    <button class="footer-lang-btn" data-lang="fr">Français</button>
+                    <button class="footer-lang-btn" data-lang="en">English</button>
+                    <button class="footer-lang-btn" data-lang="ht">Kreyòl Ayisyen</button>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 GidPam. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+                <p class="project-credit" data-i18n="footer_project">Projet de fin d'année</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeAuthModal()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            
+            <div class="modal-header">
+                <div class="modal-logo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                <h2 id="modalTitle" data-i18n="modal_login_title">Connexion</h2>
+                <p id="modalSubtitle" data-i18n="modal_login_subtitle">Content de te revoir!</p>
+            </div>
+            
+            <!-- Login Form -->
+            <form class="auth-form" id="loginForm" onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="loginEmail" data-i18n="form_email">Email</label>
+                    <input type="email" id="loginEmail" placeholder="ton.email@exemple.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword" data-i18n="form_password">Mot de passe</label>
+                    <input type="password" id="loginPassword" placeholder="Ton mot de passe" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-full" data-i18n="btn_login">Se connecter</button>
+            </form>
+            
+            <!-- Register Form -->
+            <form class="auth-form hidden" id="registerForm" onsubmit="handleRegister(event)">
+                <div class="form-group">
+                    <label for="registerName" data-i18n="form_name">Nom complet</label>
+                    <input type="text" id="registerName" placeholder="Ton nom" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail" data-i18n="form_email">Email</label>
+                    <input type="email" id="registerEmail" placeholder="ton.email@exemple.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword" data-i18n="form_password">Mot de passe</label>
+                    <input type="password" id="registerPassword" placeholder="Crée un mot de passe" required>
+                </div>
+                <div class="form-group">
+                    <label for="registerConfirm" data-i18n="form_confirm">Confirmer le mot de passe</label>
+                    <input type="password" id="registerConfirm" placeholder="Confirme ton mot de passe" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-full" data-i18n="btn_register">Créer mon compte</button>
+            </form>
+            
+            <div class="modal-footer">
+                <p id="switchToRegisterText">
+                    <span data-i18n="modal_no_account">Pas encore de compte?</span>
+                    <button type="button" class="link-btn" onclick="switchAuthForm('register')" data-i18n="modal_register_link">S'inscrire</button>
+                </p>
+                <p id="switchToLoginText" class="hidden">
+                    <span data-i18n="modal_has_account">Déjà un compte?</span>
+                    <button type="button" class="link-btn" onclick="switchAuthForm('login')" data-i18n="modal_login_link">Se connecter</button>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="toast">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+        </svg>
+        <span id="toastMessage">Action réussie!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+{
+  "proverbes_creoles": {
+    "motivation": [
+      "Men anpil chay pa lou - Plusieurs mains rendent la charge légère",
+      "Piti piti zwazo fè nich li - Petit à petit l'oiseau fait son nid",
+      "Sa ki gen tan gen lavi - Qui a du temps a de la vie",
+      "Pa gen mizè ki dire lontan - Aucune misère ne dure éternellement",
+      "Lè ou grenn, ou rekòlte - Quand on sème, on récolte"
+    ],
+    "persistence": [
+      "Dèyè mòn gen mòn - Derrière la montagne il y a la montagne",
+      "Pa lage kòd nan dlo pou pwason - Ne lâche pas la corde dans l'eau pour le poisson",
+      "Ou pa ka wè solèy leve nan mitan lannuit - On ne peut pas voir le soleil se lever au milieu de la nuit",
+      "Pase soufle nan bwa - Il faut passer le souffle dans le bois (persévérer)"
+    ],
+    "sagesse": [
+      "Konnen ou se mwatye batay - Se connaître soi-même est la moitié de la bataille",
+      "Pa mete tout ze ou nan yon panye - Ne mets pas tous tes œufs dans le même panier",
+      "Lè w gen lajan, ou gen zanmi; lè w pa gen lajan, ou konnen ki moun zanmi w - Quand tu as de l'argent, tu as des amis; quand tu n'en as pas, tu sais qui sont tes vrais amis",
+      "Sa ou pa konnen pa fè ou mal - Ce que tu ne sais pas ne te fait pas mal"
+    ],
+    "avenir": [
+      "Avni pa gen mèt - L'avenir n'a pas de maître",
+      "Demain gen tan - Demain a du temps",
+      "Lavi se yon lekòl - La vie est une école",
+      "Ou pa ka konnen sa lapli pote - On ne sait jamais ce que la pluie apporte"
+    ]
+  },
+  "encouragements": {
+    "decouragement": [
+      "Pa dekouraje, chak jou se yon nouvo opòtinite!",
+      "Ou gen talan an ou, ou jis bezwen yon ti tan pou montre li!",
+      "Mwen kwè nan ou, ou pi fò pase ou panse!",
+      "Gen moun ki te nan pozisyon ou a epi ki reyisi. Ou ka fè li tou!"
+    ],
+    "stress_etudes": [
+      "Pran yon gwo souf, ou kapab fè sa!",
+      "Ou pa poukont ou, gen moun ki la pou ede ou!",
+      "Yon ti repo, yon ti rekreyasyon, epi ou rekòmanse pi fò!",
+      "Ou te rive twò lwen pou abandone kounye a!"
+    ],
+    "doutes": [
+      "Ou gen dwa gen dout, men pa kite dout yo anpeche ou avanse!",
+      "Tout moun pase nan moman sa yo. Ou va soti pi fò!",
+      "Kredite nan tèt ou, ou merite reyisi!",
+      "Ou gen yon avni klere devan ou, pa kite ti pwoblèm yo anpeche ou wè li!"
+    ]
+  },
+  "conseils_grands_freres": {
+    "etudes": [
+      "Frè mwen, etid se envestisman nan avni ou. Pa prese, pran tan ou!",
+      "Ou pa bezwen nòt 100% pou reyisi. Pèsistans pi enpòtan!",
+      "Jwenn yon moun ou fè konfyans pou pale de difikilte ou yo!",
+      "Fè ti repo ant etid yo, sa ede ou rete konsantre!"
+    ],
+    "carriere": [
+      "Pa chwazi yon karyè pou lajan sèlman. Ou dwe renmen sa ou fè!",
+      "Kòmanse nan baz yo, monte gradyèlman. Chak etap enpòtan!",
+      "Bati rezo ou, zanmi yo ka ouvri pòt pou ou!",
+      "Aprann toujou, menm lè ou fin diplome. Konesans pa gen limit!"
+    ],
+    "vie": [
+      "Ou gen yon sèl lavi, viv li ak kè kontan!",
+      "Pa kite presyon sosyal la detèmine chwa ou yo!",
+      "Ou responsab de avni ou. Pran desizyon ou ak matirite!",
+      "Gen moun ki kwè nan ou. Pa dezapwente yo!"
+    ]
+  }
+}
